@@ -1,0 +1,6 @@
+@BlogPatience_HostAddress = http://localhost:5177
+
+GET {{BlogPatience_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
